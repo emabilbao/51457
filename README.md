@@ -35,7 +35,7 @@ El proyecto realiza:
 Clonar el repositorio:
 
 ```bash
-git clone 
+git clone https://github.com/emabilbao/51457.git
 ```
 
 Ingresar a la carpeta del proyecto:
