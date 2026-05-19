@@ -1,0 +1,15 @@
+schedule = time_field {" " time_field};
+
+time_field = value | range | step | wildcard | list;
+
+value = NUMBER;
+
+range = NUMBER "-" NUMBER;
+
+step = (wildcard | range | value) "/" NUMBER;
+
+wildcard = "*";
+
+list = item {"," item};
+
+item = value | range;
